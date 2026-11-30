@@ -66,31 +66,47 @@ python inference.py --model models/attention_unet_resnet34.joblib --image data/S
 
 ```
 flood-segmentation-sentinel1/
-├── FloodSegmentation_Defense/   ← дайын модель және демонстрация (осыдан бастаңыз)
-│   ├── models/                  оқытылған модель (.joblib)
-│   ├── inference.py             модельді жүктеу және болжам жасау
-│   ├── FloodSegmentation_KZ.ipynb  қазақ тіліндегі демонстрация ноутбугі
-│   ├── outputs/, reports/       графиктер, метрикалар, оқыту тарихы
-│   └── data/splits/             ресми train / validation / test / Боливия тізімдері
-├── flood/                       негізгі код
-│   ├── data.py                  деректерді жүктеу, тексеру, нормализация
-│   ├── models.py                U-Net, ResNet-34 U-Net, Attention U-Net
-│   ├── train.py                 оқыту циклі және checkpoint-тер
-│   ├── evaluate.py              бағалау, шекті таңдау, карталар
-│   └── improve.py               қосымша жақсартулар (шекара шығыны, TTA)
-├── notebooks/                   Google Colab ноутбуктері (модельдерді оқыту)
-├── reports/                     тәжірибе скрипттері, кестелер, Боливия бойынша қателер талдауы
-└── tests/                       автоматты тексерулер
+├── README.md
+├── LICENSE
+├── requirements.txt          дайын модельді іске қосу тәуелділіктері
+├── requirements-colab.txt    Colab-та оқыту тәуелділіктері
+├── configs/                  E02–E05 тәжірибелерінің конфигурациялары
+├── data/                     деректердің өзі емес, жүктеу нұсқаулығы
+├── notebooks/                Google Colab ноутбуктері
+├── flood/                    бастапқы код
+│   ├── data.py               деректерді жүктеу, тексеру, нормализация
+│   ├── models.py             U-Net, ResNet-34 U-Net, Attention U-Net
+│   ├── train.py              оқыту циклі және checkpoint-тер
+│   ├── evaluate.py           бағалау, шекті таңдау, карталар
+│   └── improve.py            қосымша жақсартулар (шекара шығыны, TTA)
+├── tests/                    автоматты тексерулер
+├── reports/                  кестелер, графиктер, оқыту журналдары
+├── models/                   салмақтардың қайда екені және оларды жүктеу
+└── FloodSegmentation_Defense/  дайын модель және демонстрация (осыдан бастаңыз)
+    ├── models/               оқытылған модель (.joblib)
+    ├── inference.py          модельді жүктеу және болжам жасау
+    ├── FloodSegmentation_KZ.ipynb  қазақ тіліндегі демонстрация ноутбугі
+    └── outputs/, reports/    графиктер, метрикалар, оқыту тарихы
 ```
 
-## Модельдерді қайта оқыту (Google Colab)
+## Модельдерді оқыту және бағалау
 
-Оқыту үшін GPU керек, сондықтан Google Colab қолданылды (Tesla T4, бір модельге шамамен 25–35 минут).
+Оқыту үшін GPU керек, сондықтан Google Colab қолданылды (Tesla T4, бір модельге шамамен 25–35 минут). Тәжірибелердің параметрлері `configs/` бумасында, деректерді жүктеу тәсілі `data/README.md` файлында.
 
 1. `notebooks/FloodSegmentation_Colab.ipynb` ноутбугін Colab-та ашыңыз. Мәзірде **Runtime → Change runtime type → T4 GPU** таңдаңыз.
 2. Ұяшықтарды ретімен орындаңыз. Деректер ресми көзден автоматты түрде жүктеледі, нәтижелер Google Drive-тағы `FloodSegmentation` бумасына сақталады. Бұл ноутбук Otsu, қарапайым U-Net және ResNet-34 U-Net модельдерін оқытады.
 3. Attention U-Net үшін: `notebooks/Attention_Bolivia_Colab.ipynb`.
 4. Сеанс үзілсе, ұяшықты қайта іске қосыңыз: оқыту соңғы сақталған дәуірден жалғасады.
+
+Бағалау (Colab, Drive қосылған соң):
+
+```python
+from flood.evaluate import evaluate
+evaluate(df, 'evaluation/resnet34', 'runs/resnet34_seed42/best.pt')   # шек validation бойынша таңдалады, содан кейін test пен Боливия
+evaluate(df, 'evaluation/otsu')                                       # Otsu базалық әдісі
+```
+
+Attention U-Net-ті негізгі тестте бағалау: `%run reports/attention_main_test_colab.py`.
 
 `notebooks/FloodSegmentation_Improve.ipynb` — модельді бірнеше seed-пен қайта оқыту және шекара қателерін азайтуға арналған қосымша ноутбук. Ол **әлі іске қосылмаған**, сондықтан оның нәтижелері жоғарыдағы кестеге кірмейді.
 
@@ -115,10 +131,17 @@ python -m pip install -r requirements-colab.txt torch
 python -m unittest discover -s tests -v
 ```
 
+## Автор және лицензия
+
+Серикпаева Аружан, ЖИТ-31 тобы, Л.Н. Гумилев атындағы Еуразия ұлттық университеті, 2026.
+Код MIT лицензиясымен таратылады (`LICENSE`). Sen1Floods11 деректері мен сыртқы кітапханалар өз лицензияларына бағынады.
+
 ## Деректер және дереккөздер
 
 - Bonafilia D., Tellman B., Anderson T., Issenberg E. *Sen1Floods11: A Georeferenced Dataset to Train and Test Deep Learning Flood Algorithms for Sentinel-1.* CVPR Workshops, 2020.
-- Деректер: <https://github.com/cloudtostreet/Sen1Floods11>. Суреттер бұл репозиторийге қосылмаған, код оларды бастапқы көзден жүктейді.
+- Деректер: <https://github.com/cloudtostreet/Sen1Floods11>. Суреттер бұл репозиторийге қосылмаған, код оларды бастапқы көзден жүктейді (`data/README.md`).
+- Iakubovskii P. Segmentation Models PyTorch: <https://github.com/qubvel-org/segmentation_models.pytorch>
+- PyTorch: <https://pytorch.org>
 
 ## Жасанды интеллект құралдары
 

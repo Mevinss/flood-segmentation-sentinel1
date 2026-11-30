@@ -5,7 +5,8 @@ __pycache__/
 .env
 .env.*
 # Sen1Floods11 суреттері қайта таратылмайды: код оларды ресми көзден жүктейді
-/data/
+/data/*
+!/data/README.md
 *.tif
 *.zip
 *.pdf
