@@ -1,9 +1,27 @@
+<p align="center">
+  <img src="docs/assets/hero.svg" alt="Sentinel-1 радар суреттерінен су басқан аумақтарды сегментациялау" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Python 3.11" src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-2.6-EE4C2C?logo=pytorch&logoColor=white">
+  <img alt="Sentinel-1" src="https://img.shields.io/badge/Sentinel--1-SAR-0e5a74">
+  <img alt="Sen1Floods11" src="https://img.shields.io/badge/data-Sen1Floods11-38bdf8">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-green">
+</p>
+
 # Sentinel-1 радар суреттерінен су басқан аумақтарды сегментациялау
 
 Бұл репозиторийде «Терең оқыту» (TO 4304) пәні бойынша курстық жұмыстың коды, оқытылған моделі және тәжірибе нәтижелері жинақталған.
 
 **Тақырып:** «Терең оқыту негізінде спутниктік суреттерден су басқан аумақтарды анықтау және сегментациялау»
 **Автор:** Серикпаева Аружан, ЖИТ-31 тобы, Л.Н. Гумилев атындағы Еуразия ұлттық университеті
+
+<p align="center">
+  <img src="docs/assets/cards.svg" alt="Жобаның негізгі ерекшеліктері" width="100%">
+</p>
+
+**Құжаттар:** [Архитектура](docs/ARCHITECTURE.md) · [Деректер](docs/DATA.md) · [Тесттер](docs/TESTING.md) · [Дайын модельді іске қосу](FloodSegmentation_Defense/README_KZ.md)
 
 ![Модель болжамының мысалы](FloodSegmentation_Defense/outputs/Bolivia_129334.png)
 
@@ -19,6 +37,14 @@
 | **Шығыс** | Су маскасы: 0 — құрлық, 1 — су |
 | **Деректер** | [Sen1Floods11](https://github.com/cloudtostreet/Sen1Floods11): 11 елдегі тасқыннан алынған 446 қолмен белгіленген сурет |
 | **Үздік модель** | Attention U-Net, энкодері ImageNet-те алдын ала оқытылған ResNet-34 |
+
+## Қалай жұмыс істейді
+
+<p align="center">
+  <img src="docs/assets/architecture.svg" alt="Деректерден су маскасына дейінгі құбыр" width="100%">
+</p>
+
+Толық сипаттама (қабаттар, деректер моделі, ағындар, шектеулер): [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ## Нәтижелер
 
@@ -126,6 +152,8 @@ Attention U-Net-ті негізгі тестте бағалау: `%run reports/a
 
 ## Тесттер
 
+Нәтижелер мен тест тізімі: [`docs/TESTING.md`](docs/TESTING.md).
+
 ```bash
 python -m pip install -r requirements-colab.txt torch
 python -m unittest discover -s tests -v
@@ -139,7 +167,7 @@ python -m unittest discover -s tests -v
 ## Деректер және дереккөздер
 
 - Bonafilia D., Tellman B., Anderson T., Issenberg E. *Sen1Floods11: A Georeferenced Dataset to Train and Test Deep Learning Flood Algorithms for Sentinel-1.* CVPR Workshops, 2020.
-- Деректер: <https://github.com/cloudtostreet/Sen1Floods11>. Суреттер бұл репозиторийге қосылмаған, код оларды бастапқы көзден жүктейді (`data/README.md`).
+- Деректер: <https://github.com/cloudtostreet/Sen1Floods11>. Суреттер бұл репозиторийге қосылмаған, код оларды бастапқы көзден жүктейді (`data/README.md`, [`docs/DATA.md`](docs/DATA.md)).
 - Iakubovskii P. Segmentation Models PyTorch: <https://github.com/qubvel-org/segmentation_models.pytorch>
 - PyTorch: <https://pytorch.org>
 

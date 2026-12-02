@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 330" width="1230" height="330" role="img" aria-label="Жоба архитектурасы: деректерден су маскасына дейінгі құбыр">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<style>
+.box{animation:in .7s ease-out both}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.flow{stroke-dasharray:5 4;animation:dash 1s linear infinite}@keyframes dash{to{stroke-dashoffset:-9}}
+</style>
+<rect width="1230" height="330" rx="18" fill="#020617"/>
+<text x="20" y="42" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Құбыр: деректерден су картасына дейін</text>
+<g transform="translate(20,70)"><g class="box" style="animation-delay:0.0s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#38bdf8"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">1</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Sen1Floods11</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">446 сурет, 11 ел</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">VV + VH, 512×512</text>
+</g></g><path d="M194 145.0 L220 145.0" stroke="#64748b" stroke-width="2" fill="none" class="flow" marker-end="url(#ah)"/><g transform="translate(224,70)"><g class="box" style="animation-delay:0.2s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#818cf8" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#818cf8"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">2</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Дайындау</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">train статистикасымен</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">нормализация, 4×256 бөлік</text>
+</g></g><path d="M398 145.0 L424 145.0" stroke="#64748b" stroke-width="2" fill="none" class="flow" marker-end="url(#ah)"/><g transform="translate(428,70)"><g class="box" style="animation-delay:0.4s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#a78bfa"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">3</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Attention U-Net</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">ResNet-34 энкодері, ImageNet</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">шығын: BCE + Dice</text>
+</g></g><path d="M602 145.0 L628 145.0" stroke="#64748b" stroke-width="2" fill="none" class="flow" marker-end="url(#ah)"/><g transform="translate(632,70)"><g class="box" style="animation-delay:0.6000000000000001s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#f472b6" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#f472b6"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">4</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Шекті таңдау</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">тек validation бойынша</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">Attention U-Net: 0,473</text>
+</g></g><path d="M806 145.0 L832 145.0" stroke="#64748b" stroke-width="2" fill="none" class="flow" marker-end="url(#ah)"/><g transform="translate(836,70)"><g class="box" style="animation-delay:0.8s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#34d399"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">5</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Бағалау</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">test және Боливия</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">IoU, F1, precision, recall</text>
+</g></g><path d="M1010 145.0 L1036 145.0" stroke="#64748b" stroke-width="2" fill="none" class="flow" marker-end="url(#ah)"/><g transform="translate(1040,70)"><g class="box" style="animation-delay:1.0s">
+  <rect width="170" height="150" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="14" fill="#fbbf24"/><text x="26" y="31" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">6</text>
+  <text x="14" y="76" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Су маскасы</text>
+  <text x="14" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#cbd5e1">GeoTIFF: 0 / 1 / 255</text>
+  <text x="14" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94a3b8">координаттар сақталған</text>
+</g></g>
+<g transform="translate(20,250)">
+  <rect width="1190" height="56" rx="12" fill="#0f172a" stroke="#334155"/>
+  <text x="16" y="24" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Оқыту:</text>
+  <text x="76" y="24" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#94a3b8">Google Colab, Tesla T4 · AdamW (lr 1e-4), пакет 8, ≤100 дәуір, ерте тоқтату, seed 42</text>
+  <text x="16" y="44" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Іске қосу:</text>
+  <text x="100" y="44" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#94a3b8">attention_unet_resnet34.joblib (91 МБ) → inference.py → prediction.tif · GPU қажет емес</text>
+</g>
+</svg>

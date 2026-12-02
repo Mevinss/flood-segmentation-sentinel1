@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Жобаның негізгі ерекшеліктері">
+<style>.card{animation:in .8s ease-out both}@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}</style>
+<g transform="translate(0,0)"><g class="card" style="animation-delay:0.0s">
+  <rect width="282" height="250" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity=".55"/>
+  <rect width="282" height="5" rx="2.5" fill="#38bdf8"/>
+  <text x="22" y="62" font-size="30">📡</text>
+  <text x="22" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Радар бұлттан өтеді</text>
+  <text x="22" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Тасқын кезінде бұлт жер бетін</text><text x="22" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">жауып тастайды. Sentinel-1</text><text x="22" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">радары (VV және VH) бұлттың</text><text x="22" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">арғы жағын да көреді.</text>
+</g></g><g transform="translate(306,0)"><g class="card" style="animation-delay:0.15s">
+  <rect width="282" height="250" rx="16" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/>
+  <rect width="282" height="5" rx="2.5" fill="#a78bfa"/>
+  <text x="22" y="62" font-size="30">⚖️</text>
+  <text x="22" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">5 әдіс — бір деректер</text>
+  <text x="22" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Otsu, U-Net, ResNet-34 U-Net (2</text><text x="22" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">нұсқа) және Attention U-Net</text><text x="22" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">бірдей бөлуде салыстырылды.</text>
+</g></g><g transform="translate(612,0)"><g class="card" style="animation-delay:0.3s">
+  <rect width="282" height="250" rx="16" fill="#0f172a" stroke="#34d399" stroke-opacity=".55"/>
+  <rect width="282" height="5" rx="2.5" fill="#34d399"/>
+  <text x="22" y="62" font-size="30">🎯</text>
+  <text x="22" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Адал бағалау</text>
+  <text x="22" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Су/құрлық шегі тек валидацияда</text><text x="22" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">таңдалады. Боливия оқытуға</text><text x="22" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">қатыспайды — жаңа аймақтағы</text><text x="22" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">сынақ.</text>
+</g></g><g transform="translate(918,0)"><g class="card" style="animation-delay:0.44999999999999996s">
+  <rect width="282" height="250" rx="16" fill="#0f172a" stroke="#fbbf24" stroke-opacity=".55"/>
+  <rect width="282" height="5" rx="2.5" fill="#fbbf24"/>
+  <text x="22" y="62" font-size="30">🚀</text>
+  <text x="22" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">GPU-сыз іске қосылады</text>
+  <text x="22" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Дайын модель (91 МБ) қарапайым</text><text x="22" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">компьютерде жұмыс істейді: бір</text><text x="22" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">команда — бір су маскасы.</text>
+</g></g>
+</svg>
